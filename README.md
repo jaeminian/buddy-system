@@ -9,6 +9,8 @@ It supports **program (scheme) management, enrollments, questionnaires, automate
 
 ## Project Overview
 
+My contributions: auth/session guardrails, matching automation, and admin tooling.
+
 **Buddy System** helps organizers run structured buddy/mentoring programs end-to-end:
 
 - Create and manage **Schemes** (programs) under **Departments**
